@@ -1,2 +1,1 @@
-# Smarthomes-
-Smarthomes Property Supermarket
+# SmartHomes-kenya 
